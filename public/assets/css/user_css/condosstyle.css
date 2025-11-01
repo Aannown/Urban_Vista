@@ -1,0 +1,31 @@
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top,
+.card-img-bottom {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+
+
+  .card-img {
+      height: 250px;
+      object-fit: cover;
+    }
+    .card-img-overlay {
+      background: rgba(0, 0, 0, 0.5); /* optional dark overlay for better readability */
+    }

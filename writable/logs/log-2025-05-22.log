@@ -1,0 +1,126 @@
+ERROR - 2025-05-22 05:56:47 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php(173): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), 'Triovista_db', 3306, '', 0)
+#1 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1408): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1427): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(168): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\Admin\Desktop\subject_name\test_app\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\Admin\Desktop\subject_name\test_app\spark(97): CodeIgniter\CLI\Console->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1408): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1427): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(168): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\Admin\Desktop\subject_name\test_app\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 C:\Users\Admin\Desktop\subject_name\test_app\spark(97): CodeIgniter\CLI\Console->run()
+#10 {main}
+ERROR - 2025-05-22 06:01:07 --> Error connecting to the database: mysqli_sql_exception: Access denied for user ''@'localhost' (using password: NO) in C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php(173): mysqli->real_connect('localhost', '', Object(SensitiveParameterValue), 'Triovista_db', 3306, '', 0)
+#1 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\Database.php(67): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#4 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\Seeder.php(97): CodeIgniter\Database\Config::forge(NULL)
+#5 C:\Users\Admin\Desktop\subject_name\test_app\system\Commands\Database\Seed.php(69): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#6 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Seed->run(Array)
+#7 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#8 C:\Users\Admin\Desktop\subject_name\test_app\spark(97): CodeIgniter\CLI\Console->run()
+#9 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user ''@'localhost' (using password: NO) in C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\Database.php(67): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+#3 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\Seeder.php(97): CodeIgniter\Database\Config::forge(NULL)
+#4 C:\Users\Admin\Desktop\subject_name\test_app\system\Commands\Database\Seed.php(69): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+#5 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Seed->run(Array)
+#6 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('db:seed', Array)
+#7 C:\Users\Admin\Desktop\subject_name\test_app\spark(97): CodeIgniter\CLI\Console->run()
+#8 {main}
+CRITICAL - 2025-05-22 06:01:07 --> Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user ''@'localhost' (using password: NO)
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\Database.php(67): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\Config.php(109): CodeIgniter\Database\Database->loadForge(Object(CodeIgniter\Database\MySQLi\Connection))
+ 3 SYSTEMPATH\Database\Seeder.php(97): CodeIgniter\Database\Config::forge(null)
+ 4 SYSTEMPATH\Commands\Database\Seed.php(69): CodeIgniter\Database\Seeder->__construct(Object(Config\Database))
+ 5 SYSTEMPATH\CLI\Commands.php(65): CodeIgniter\Commands\Database\Seed->run([...])
+ 6 SYSTEMPATH\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('db:seed', [...])
+ 7 ROOTPATH\spark(97): CodeIgniter\CLI\Console->run()
+ERROR - 2025-05-22 06:10:58 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'triovista_db' in C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php:173
+Stack trace:
+#0 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php(173): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'Triovista_db', 3306, '', 0)
+#1 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1408): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#4 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1427): CodeIgniter\Database\BaseConnection->listTables()
+#5 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#6 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(168): CodeIgniter\Database\MigrationRunner->ensureTable()
+#7 C:\Users\Admin\Desktop\subject_name\test_app\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#8 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#9 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#10 C:\Users\Admin\Desktop\subject_name\test_app\spark(97): CodeIgniter\CLI\Console->run()
+#11 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'triovista_db' in C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MySQLi\Connection.php:218
+Stack trace:
+#0 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(573): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1408): CodeIgniter\Database\BaseConnection->query('SHOW TABLES FRO...')
+#3 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\BaseConnection.php(1427): CodeIgniter\Database\BaseConnection->listTables()
+#4 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(768): CodeIgniter\Database\BaseConnection->tableExists('migrations')
+#5 C:\Users\Admin\Desktop\subject_name\test_app\system\Database\MigrationRunner.php(168): CodeIgniter\Database\MigrationRunner->ensureTable()
+#6 C:\Users\Admin\Desktop\subject_name\test_app\system\Commands\Database\Migrate.php(84): CodeIgniter\Database\MigrationRunner->latest(NULL)
+#7 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Commands.php(65): CodeIgniter\Commands\Database\Migrate->run(Array)
+#8 C:\Users\Admin\Desktop\subject_name\test_app\system\CLI\Console.php(37): CodeIgniter\CLI\Commands->run('migrate', Array)
+#9 C:\Users\Admin\Desktop\subject_name\test_app\spark(97): CodeIgniter\CLI\Console->run()
+#10 {main}
+INFO - 2025-05-22 12:30:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 12:47:20 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 12:50:32 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 12:51:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 12:54:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 12:54:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 12:57:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 14:03:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-05-22 14:03:56 --> Class "App\Controllers\AdminControllers\UserModel" not found
+in APPPATH\Controllers\AdminControllers\AdminController.php on line 45.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\AdminControllers\AdminController->adduser()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminControllers\AdminController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('FCPATH\\index.php')
+CRITICAL - 2025-05-22 14:08:31 --> Class "App\Models\UserModel" not found
+in APPPATH\Controllers\AdminControllers\AdminController.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\AdminControllers\AdminController->adduser()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminControllers\AdminController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('FCPATH\\index.php')
+CRITICAL - 2025-05-22 14:08:40 --> Class "App\Models\UserModel" not found
+in APPPATH\Controllers\AdminControllers\AdminController.php on line 46.
+ 1 SYSTEMPATH\CodeIgniter.php(934): App\Controllers\AdminControllers\AdminController->adduser()
+ 2 SYSTEMPATH\CodeIgniter.php(499): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AdminControllers\AdminController))
+ 3 SYSTEMPATH\CodeIgniter.php(368): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Commands\Server\rewrite.php(47): require_once('FCPATH\\index.php')
+INFO - 2025-05-22 14:14:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 14:14:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 14:40:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 15:23:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 15:23:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 15:25:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+INFO - 2025-05-22 15:25:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.

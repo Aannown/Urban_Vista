@@ -1,0 +1,28 @@
+  /* Fix sidebar to full height and top */
+    .admin-sidebar {
+      width: 200px;
+      top: 0;
+      left: 0;
+      z-index: 1;
+    }
+
+    /* Make sure top navbar is above the sidebar */
+    .navbar {
+      z-index: 1000;
+      background-color: #003D3B;
+      
+    }
+
+    /* Prevent sidebar from overlapping top navbar visually */
+    .main-content {
+      margin-left: 200px;
+      padding-top: 80px;
+    }
+
+    .admin-sidebar h5 {
+      margin-top: 60px; /* Push below navbar visually */
+    }
+
+    .admin-sidebar .nav-link:hover {
+      background-color: rgba(0, 61, 59, 1);
+    }
